@@ -1,4 +1,4 @@
-export default function ProjectCard({ project }) {
+export default function ProjectsCard({ project }) {
     const { projectName, projectDesc, tools, githubUrl, liveUrl } = project;
 
     return (
