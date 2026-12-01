@@ -1,30 +1,38 @@
-export default function ProjectsCard({ project }) {
-    const { projectName, projectDesc, tools, githubUrl, liveUrl } = project;
+export default function ProjectCard({ project }) {
+    const { projectName, projectDesc, image, tools, githubUrl, liveUrl } = project;
 
     return (
         <article className="project-card">
-        <h3>{projectName}</h3>
-        <p className="project-desc">{projectDesc}</p>
+        {image && (
+            <div className="project-image-wrapper">
+            <img src={image} alt={`${projectName} preview`} />
+            </div>
+        )}
 
-        <div className="tools-list">
+        <div className="project-info">
+            <h3>{projectName}</h3>
+            <p className="project-desc">{projectDesc}</p>
+
+            <div className="tools-list">
             {tools.map((tool) => (
-            <span key={tool} className="tool-badge">
+                <span key={tool} className="tool-badge">
                 {tool}
-            </span>
+                </span>
             ))}
-        </div>
+            </div>
 
-        <div className="project-links">
+            <div className="project-links">
             {githubUrl && (
-            <a href={githubUrl} target="_blank" rel="noopener noreferrer">
+                <a href={githubUrl} target="_blank" rel="noopener noreferrer">
                 GitHub
-            </a>
+                </a>
             )}
             {liveUrl && (
-            <a href={liveUrl} target="_blank" rel="noopener noreferrer">
+                <a href={liveUrl} target="_blank" rel="noopener noreferrer">
                 Live Demo
-            </a>
+                </a>
             )}
+            </div>
         </div>
         </article>
     );

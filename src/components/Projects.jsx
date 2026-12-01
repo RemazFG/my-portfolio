@@ -7,7 +7,7 @@ export default function Projects() {
         <section id="projects" className="projects-section">
         <h2>Projects</h2>
         <div className="projects-grid">
-            {Projects.map((project) => (
+            {projects.map((project) => (
             <ProjectsCard key={project.id} project={project} />
             ))}
         </div>

@@ -2,9 +2,9 @@
     position: sticky;
     top: 0;
     z-index: 100;
-    background-color: rgba(15, 15, 20, 0.85);
+    background-color: var(--bg-navbar);
     backdrop-filter: blur(10px);
-    border-bottom: 1px solid #2e2e38;
+    border-bottom: 1px solid var(--border-color);
     }
 
     .navbar-container {
@@ -19,13 +19,13 @@
     .navbar-logo {
     font-size: 1.4rem;
     font-weight: 700;
-    color: #f4f4f5;
+    color: var(--text-primary);
     text-decoration: none;
     letter-spacing: -0.5px;
     }
 
     .navbar-logo span {
-    color: #3b82f6;
+    color: var(--accent);
     }
 
     .nav-links {
@@ -35,7 +35,7 @@
     }
 
     .nav-links a {
-    color: #a1a1aa;
+    color: var(--text-muted);
     text-decoration: none;
     font-size: 0.95rem;
     font-weight: 500;
@@ -43,18 +43,18 @@
     }
 
     .nav-links a:hover {
-    color: #f4f4f5;
+    color: var(--accent);
     }
 
     .nav-links .nav-cta {
     padding: 0.45rem 1rem;
     border-radius: 8px;
-    background-color: #3b82f6;
+    background-color: var(--accent);
     color: #ffffff;
     }
 
     .nav-links .nav-cta:hover {
-    background-color: #2563eb;
+    background-color: var(--accent-hover);
     color: #ffffff;
     }
 
@@ -62,30 +62,31 @@
     display: none;
     background: none;
     border: none;
-    color: #f4f4f5;
+    color: var(--text-primary);
     font-size: 1.5rem;
     cursor: pointer;
-}
+    }
 
-@media (max-width: 768px) {
+    @media (max-width: 768px) {
     .menu-toggle {
         display: block;
     }
 
     .nav-links {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    flex-direction: column;
-    background-color: #16161d;
-    border-bottom: 1px solid #2e2e38;
-    padding: 1.5rem;
-    gap: 1.25rem;
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background-color: var(--bg-card);
+        border-bottom: 1px solid var(--border-color);
+        padding: 1.5rem;
+        gap: 1.25rem;
+        box-shadow: var(--shadow-sm);
     }
 
     .nav-links.open {
         display: flex;
     }
-}
+    }

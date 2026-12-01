@@ -7,67 +7,116 @@
     .projects-section h2 {
     font-size: 2rem;
     margin-bottom: 2rem;
+    color: var(--text-primary);
     }
 
+    /* Single full-width column */
     .projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
-    }
-
-    .project-card {
     display: flex;
     flex-direction: column;
-    padding: 1.5rem;
-    border: 1px solid #2e2e38;
-    border-radius: 12px;
-    background-color: #16161d;
-    transition: transform 0.2s ease, border-color 0.2s ease;
+    gap: 2rem;
+    }
+
+    /* Side-by-side layout inside each full-width card */
+    .project-card {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    background-color: var(--bg-card);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .project-card:hover {
     transform: translateY(-4px);
-    border-color: #3b82f6;
+    border-color: var(--accent);
+    box-shadow: var(--shadow-hover);
     }
 
-    .project-card h3 {
+    .project-image-wrapper {
+    background-color: var(--bg-badge);
+    min-height: 280px;
+    overflow: hidden;
+    }
+
+    .project-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    transition: transform 0.3s ease;
+    }
+
+    .project-card:hover .project-image-wrapper img {
+    transform: scale(1.03);
+    }
+
+    .project-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem;
+    }
+
+    .project-info h3 {
     margin: 0 0 0.75rem;
-    font-size: 1.25rem;
+    font-size: 1.5rem;
+    color: var(--text-primary);
     }
 
     .project-desc {
-    color: #a1a1aa;
-    line-height: 1.6;
-    margin: 0 0 1.25rem;
-    flex-grow: 1;
+    color: var(--text-muted);
+    line-height: 1.65;
+    margin: 0 0 1.5rem;
     }
 
     .tools-list {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    margin-bottom: 1.25rem;
+    margin-bottom: 1.5rem;
     }
 
     .tool-badge {
-    font-size: 0.8rem;
-    padding: 0.25rem 0.65rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+    padding: 0.3rem 0.75rem;
     border-radius: 999px;
-    background-color: #242430;
-    color: #93c5fd;
+    background-color: var(--bg-badge);
+    color: var(--accent-text);
     }
 
     .project-links {
     display: flex;
-    gap: 1rem;
+    gap: 1.25rem;
     }
 
     .project-links a {
-    color: #3b82f6;
+    color: var(--accent);
     text-decoration: none;
-    font-weight: 500;
+    font-weight: 600;
     }
 
     .project-links a:hover {
-        text-decoration: underline;
+    color: var(--accent-hover);
+    text-decoration: underline;
+    }
+
+    /* Stack image on top of text for mobile & tablets */
+    @media (max-width: 768px) {
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image-wrapper {
+        min-height: 220px;
+        max-height: 260px;
+    }
+
+    .project-info {
+        padding: 1.5rem;
+    }
     }

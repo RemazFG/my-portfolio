@@ -1,29 +1,31 @@
+import nodesphereImg from "../assets/nodesphere.png";
+import socotechImg from "../assets/socotech.png";
+
 export const projects = [
     {
         id: 1,
         projectName: "NodeSphere",
-        projectDesc:
-        "Replace with your actual description of NodeSphere.",
-        tools: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"], // Update to match your exact stack
-        githubUrl: "https://github.com/RemazFG/NodeSphere",
-        liveUrl: "", // Optional: leave empty if not deployed yet
-    },
-
-    {
-        id: 2,
-        projectName: "Soco.Tech",
-        projectDesc:
-        "Replace with your actual description of Soco.Tech.",
-        tools: ["HTML", "CSS", "JavaScript"], // Update to match your exact stack
-        githubUrl: "https://github.com/RemazFG/Soco.Tech",
+        projectDesc: "Your description of NodeSphere...",
+        image: nodesphereImg,
+        tools: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+        githubUrl: "https://github.com/your-username/nodesphere",
         liveUrl: "",
     },
-
+    {
+        id: 2,
+        projectName: "SocoTech",
+        projectDesc: "Your description of SocoTech...",
+        image: socotechImg,
+        tools: ["HTML", "CSS", "JavaScript"],
+        githubUrl: "https://github.com/your-username/socotech",
+        liveUrl: "",
+    },
     {
         id: 3,
         projectName: "Password Generator",
         projectDesc:
         "Replace with your actual description of Password Generator.",
+        image: nodesphereImg,
         tools: ["HTML", "CSS", "JavaScript"], // Update to match your exact stack
         githubUrl: "https://github.com/RemazFG/Password-Generator",
         liveUrl: "",
