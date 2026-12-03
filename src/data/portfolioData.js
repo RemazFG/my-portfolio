@@ -1,7 +1,7 @@
 import nodesphereImg from "../assets/nodesphere.png";
-import nodespherLogo from "../assets/nodesphere-stackedLogo.png";
+import nodespherLogo from "../assets/nodesphere-logo.png";
 import socotechImg from "../assets/socotech.png";
-import socotechLogo from "../assets/socoTech-stackedLogo.png";
+import socotechLogo from "../assets/socoTech-logo.png";
 
 import passwordGeneratorImg from "../assets/passwordGenerator.png"; 
 
@@ -27,7 +27,7 @@ export const projects = [
     },
     {
         id: 2,
-        projectName: "SocoTech",
+        projectName: "Soco.Tech",
         logo: socotechLogo,
         projectDesc: "Your description of SocoTech...",
         image: socotechImg,
@@ -47,7 +47,7 @@ export const projects = [
     {
         id: 3,
         projectName: "Password Generator",
-        logo: passwordGeneratorLogo,
+        // logo: passwordGeneratorLogo,
         projectDesc:
         "Replace with your actual description of Password Generator.",
         image: passwordGeneratorImg,

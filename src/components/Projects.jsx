@@ -1,4 +1,4 @@
-import { projects } from "../data/porfolioData";
+import { projects } from "../data/portfolioData";
 import ProjectsCard from "./ProjectsCard";
 import "./Projects.css";
 
