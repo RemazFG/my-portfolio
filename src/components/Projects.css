@@ -105,6 +105,33 @@
     text-decoration: underline;
     }
 
+    .project-card.clickable {
+    cursor: pointer;
+    }
+
+    .project-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    }
+
+    .project-header h3 {
+    margin: 0;
+    }
+
+    .project-logo {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    border-radius: 8px;
+    }
+
+    .view-case-study {
+    color: var(--accent);
+    font-weight: 600;
+    margin-right: auto;
+    }
     /* Stack image on top of text for mobile & tablets */
     @media (max-width: 768px) {
     .project-card {
