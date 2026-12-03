@@ -1,5 +1,6 @@
 import nodesphereImg from "../assets/nodesphere.png";
 import socotechImg from "../assets/socotech.png";
+import passwordGeneratorImg from "../assets/passwordGenerator.png"; 
 
 export const projects = [
     {
@@ -25,7 +26,7 @@ export const projects = [
         projectName: "Password Generator",
         projectDesc:
         "Replace with your actual description of Password Generator.",
-        image: nodesphereImg,
+        image: passwordGeneratorImg,
         tools: ["HTML", "CSS", "JavaScript"], // Update to match your exact stack
         githubUrl: "https://github.com/RemazFG/Password-Generator",
         liveUrl: "",
