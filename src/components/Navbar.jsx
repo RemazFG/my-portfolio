@@ -23,8 +23,8 @@ export default function Navbar() {
 
             <nav className={`nav-links ${menuOpen ? "open" : ""}`}>
             <a href="#about" onClick={closeMenu}>About</a>
-            <a href="#skills" onClick={closeMenu}>Skills</a>
             <a href="#projects" onClick={closeMenu}>Projects</a>
+            <a href="#skills" onClick={closeMenu}>Skills</a>
             <a href="#contact" onClick={closeMenu} className="nav-cta">
                 Contact
             </a>
