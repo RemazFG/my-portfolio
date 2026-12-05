@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
+import remazLogo from "../assets/remaz-logo.png"; // Match your exact filename
 import "./Navbar.css";
 
 export default function Navbar() {
@@ -9,9 +11,13 @@ export default function Navbar() {
     return (
         <header className="navbar">
         <div className="navbar-container">
-            <a href="#home" className="navbar-logo" onClick={closeMenu}>
-            Remaz<span>.</span>
-            </a>
+            <Link to="/" className="navbar-logo" onClick={closeMenu}>
+            <img
+                src={remazLogo}
+                alt="Remaz Alotaibi Logo"
+                className="navbar-logo-img"
+            />
+            </Link>
 
             <button
             className="menu-toggle"
@@ -22,10 +28,10 @@ export default function Navbar() {
             </button>
 
             <nav className={`nav-links ${menuOpen ? "open" : ""}`}>
-            <a href="#about" onClick={closeMenu}>About</a>
-            <a href="#projects" onClick={closeMenu}>Projects</a>
-            <a href="#skills" onClick={closeMenu}>Skills</a>
-            <a href="#contact" onClick={closeMenu} className="nav-cta">
+            <a href="/#home" onClick={closeMenu}>About</a>
+            <a href="/#projects" onClick={closeMenu}>Projects</a>
+            <a href="/#skills" onClick={closeMenu}>Skills</a>
+            <a href="/#contact" onClick={closeMenu} className="nav-cta">
                 Contact
             </a>
             </nav>

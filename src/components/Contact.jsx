@@ -49,13 +49,13 @@ export default function Contact() {
                 </div>
                 <span className="contact-label">Phone</span>
             </div>
-            <a href="tel:+966500000000" className="contact-value">
-                +966 5X XXX XXXX
+            <a href="tel:+966502229433" className="contact-value">
+                +966 50 222 9433
             </a>
             <button
                 type="button"
                 className="copy-btn"
-                onClick={() => handleCopy("+966500000000", "phone")}
+                onClick={() => handleCopy("+966502229433", "phone")}
             >
                 {copied === "phone" ? "Copied ✓" : "Copy Number"}
             </button>
