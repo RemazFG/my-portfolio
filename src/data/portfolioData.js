@@ -2,8 +2,13 @@ import nodesphereImg from "../assets/nodesphere.png";
 import nodesphereLogo from "../assets/nodesphere-logo.png";
 import socotechImg from "../assets/socotech.png";
 import socotechLogo from "../assets/socoTech-logo.png";
-
 import passwordGeneratorImg from "../assets/passwordGenerator.png"; 
+
+// Example imports at the top of portfolioData.js
+import nodesphereDashboard from "../assets/nodesphere-dashboard.png";
+import nodesphereDocs from "../assets/nodesphere-docs.png";
+// import socotechCart from "../assets/socotech-cart.png";
+// import socotechAccount from "../assets/socotech-account.png";
 
 export const projects = [
     {
@@ -60,7 +65,17 @@ export const projects = [
             desc: "Developed modular pages with React, Vite, and React Router—including interactive dashboard tabs and authentication flows.",
         },
         ],
-
+        //images of the dashboard and docs pages
+        gallery: [
+            {
+                image: nodesphereDashboard,
+                caption: "Interactive Dashboard — Device monitoring and analytics view",
+            },
+            {
+                image: nodesphereDocs,
+                caption: "Developer Docs & API — Structured technical documentation",
+            },
+        ],
         // 5. Results
         results: [
         {
@@ -123,7 +138,17 @@ export const projects = [
             desc: "Implemented JavaScript functions to sync item quantities, calculate cart totals dynamically, and save cart state using localStorage.",
         },
         ],
-
+        // //images of the cart and account pages
+        // gallery: [
+        //     {
+        //         image: socotechCart,
+        //         caption: "Shopping Cart — Dynamic quantity updates and live total calculation",
+        //     },
+        //     {
+        //         image: socotechAccount,
+        //         caption: "User Account — Tabbed profile, order history, and saved items",
+        //     },
+        // ],
         // 5. Results
         results: [
         {

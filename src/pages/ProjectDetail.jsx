@@ -73,6 +73,28 @@ export default function ProjectDetail() {
             ))}
             </div>
         </section>
+        
+        {/* Gallery Images */}
+        {/* Optional: Key Screens Gallery */}
+        {project.gallery && project.gallery.length > 0 && (
+            <section className="detail-block">
+            <h2>Key Screens</h2>
+            <div className="gallery-grid">
+                {project.gallery.map((screen, index) => (
+                <figure key={index} className="gallery-card">
+                    <div className="gallery-img-wrapper">
+                    <img src={screen.image} alt={screen.caption} />
+                    </div>
+                    {screen.caption && (
+                    <figcaption className="gallery-caption">
+                        {screen.caption}
+                    </figcaption>
+                    )}
+                </figure>
+                ))}
+            </div>
+            </section>
+        )}
 
         {/* 5. Results (2 boxes side by side) */}
         <section className="detail-block">
